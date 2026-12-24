@@ -33,9 +33,9 @@ A command-line implementation of the Lights Out puzzle game built for the "Intro
 
 ### Screenshot
 
-![Project screenshot](screenshots/Screenshot%202026-12-24%140722.png)
+![Project screenshot](screenshots/Screenshot%202026-12-24%20140722.png)
 
-![Project screenshot](screenshots/Screenshot%202026-12-24%140801.png)
+![Project screenshot](screenshots/Screenshot%202026-12-24%20140801.png)
 
 ## Build process
 
