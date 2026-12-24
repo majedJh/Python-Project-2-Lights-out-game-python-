@@ -1,0 +1,19 @@
+The game "light-out" is game, where a starting n x n initial board of lamps is shown on the screen,
+some of those lamps are on while the others are off. The player clicks on the desired square to toggle 
+it (turn it off if it was on and the other way around), as well as all the squares touching the clicked-on
+square vertically and horizontally.
+
+The goal of the game is to turn all the squares off using the given n-moves
+
+The expected position input is in the format i j, or q for quitting the current game. Any other invalid
+input format (or valid format but invalid position e.g. out of the board) will not require a move from the
+user, it will alert that the input is false then reask him to input again until he enters a valid input. The
+program validates the format of the input, handles it then validates the given position according to the
+board size. The validating logic throughout the program is divided as small as it can be for reuseability and
+cleanness. 
+
+After the user ends a game (either by not having any more moves or by quitting), the program will ask him if
+he wants to replay (asks to enter y for yes and n for no), handles the format of the answer then the answer
+itsellf. The process is repeated until the user enters "n" so the program will be ended 
+
+# Sources: https://www.w3schools.com/ for some python's built-in functions, methods and other key words.
